@@ -103,6 +103,7 @@ Miten rakentaa kosteusmittari! Wiki in english below
 >     _Serial.println("Too much water is too much");_
 
 >     _//Turn the blue led on_
+
 >     _digitalWrite(ledBlue, HIGH);_
 
 >     _digitalWrite(ledGreen, LOW);_
